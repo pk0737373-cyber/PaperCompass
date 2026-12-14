@@ -1297,6 +1297,32 @@ const PaperCompass = ({ onBack }) => {
   // ── 선행연구 검증 DB: { 'IV→MV' 또는 'MV→DV': { count, sources, verdict } } ──
   // verdict: 'strong' (5편+), 'moderate' (2~4편), 'weak' (1편), 'none' (0편)
  const researchPairDB = {
+'AI리터러시→사용의도': { count: 1, sources: '타교: 윤종현(2025)', verdict: 'emerging' },
+'지각된 유용성→AI리터러시': { count: 1, sources: '타교: 윤종현(2025)', verdict: 'emerging' },
+'AI리터러시→혁신행동': { count: 2, sources: '타교: 설영영(2026), 오수경(2026)', verdict: 'moderate' },
+'AI리터러시→AI자기효능감': { count: 1, sources: '타교: 설영영(2026)', verdict: 'emerging' },
+'AI자기효능감→혁신행동': { count: 1, sources: '타교: 설영영(2026)', verdict: 'emerging' },
+'AI리터러시→창의성': { count: 1, sources: '타교: 구병주(2026)', verdict: 'emerging' },
+'AI리터러시→학업적자기효능감': { count: 1, sources: '타교: 왕설영(2026)', verdict: 'emerging' },
+'학업적자기효능감→학습몰입': { count: 1, sources: '타교: 왕설영(2026)', verdict: 'emerging' },
+'생성형AI특성→개인창의성': { count: 1, sources: '타교: 라동기(2026)', verdict: 'emerging' },
+'AI TRiSM특성→생성형AI도입의도': { count: 1, sources: '타교: 김영수(2024)', verdict: 'emerging' },
+'기술준비도→사용의도': { count: 1, sources: '타교: 백성식(2024)', verdict: 'emerging' },
+'성과기대→수용의도': { count: 2, sources: '타교: 임윤환(2025), 최문천(2026)', verdict: 'moderate' },
+'노력기대→수용의도': { count: 2, sources: '타교: 임윤환(2025), 최문천(2026)', verdict: 'moderate' },
+'사회적 영향→수용의도': { count: 2, sources: '타교: 임윤환(2025), 최문천(2026)', verdict: 'moderate' },
+'사회적 영향→테크노스트레스': { count: 1, sources: '타교: 안재석(2026)', verdict: 'emerging' },
+'테크노스트레스→성과기대': { count: 1, sources: '타교: 안재석(2026)', verdict: 'emerging' },
+'디지털전환인식→디지털전환행동': { count: 1, sources: '타교: 정원석(2023)', verdict: 'emerging' },
+'디지털전환수용의도→디지털전환행동': { count: 1, sources: '타교: 정원석(2023)', verdict: 'emerging' },
+'정책기대→ChatGPT이용의도': { count: 1, sources: '타교: 정양범(2024)', verdict: 'emerging' },
+'혁신성→ChatGPT이용의도': { count: 1, sources: '타교: 정양범(2024)', verdict: 'emerging' },
+'UTAUT2요인→생성형AI사용의도': { count: 1, sources: '타교: 윤성임(2024)', verdict: 'emerging' },
+'디지털리터러시역량→AI활용교육수용의도': { count: 1, sources: '타교: 장수빈(2025)', verdict: 'emerging' },
+'관광AI리터러시→행동의도': { count: 1, sources: '타교: 권유인(2026)', verdict: 'emerging' },
+'사회적동기→생성형AI콘텐츠수용': { count: 1, sources: '타교: 톈웨이치(2025)', verdict: 'emerging' },
+'과업기술적합→생성형AI지속사용의도': { count: 1, sources: '타교: 김성곤(2026)', verdict: 'emerging' },
+'생성형AI-과업적합성→생성형AI사용': { count: 1, sources: '타교: 이윤희(2023)', verdict: 'emerging' },
 'LMX→이직의도': { count: 4, sources: 'SVU: 박성헌(2025) / 최영철(2023), 조원희(2023), Harris et al.(2005) / paperDetailDB 동기화: Wayne, Shore & Liden(1997), 이범재(2015), 조원희(2020) / 전수 보강v3: 김원동(2009)', verdict: 'moderate' },
 'LMX→조직몰입': { count: 9, sources: 'SVU: 박성헌(2025) / 도철구(2018), 김태학(2023), 전공중(2021), 이형백·최동락(2015), 박인규(2023) / 타교: Gerstner&Day(1997) / Graen&Uhl-Bien(1995), Bien(1995) / paperDetailDB 동기화: Bass & Avolio(1995, MLQ), Bass(1985), Gerstner & Day(1997), 강세현(2020), 고혜원(2014), 김경수·손재영(2009), 김민지(2014), 김창섭(2021), 김태학(2022), 도철구(2019)_LMX매개, 박광철(2010), 박미선(2014), 박인규(2022), 범보룡(2013), 유엽평(2025), 이승우(2009), 이화정(2015), 최광수(2015), 최성표(2015), 한태진(2008), 황남연(2023), 황범순(2022) / 전수 보강v3: 김원동(2009), 유항근(2010), 이성우(2013), 이준형(2013)', verdict: 'strong' },
 'LMX→조직시민행동': { count: 4, sources: 'SVU: 박성헌(2025) / 이형백·최동락(2015) / 타교: Wayne et al.(1997) / Ilies et al.(2007) / paperDetailDB 동기화: Wang et al.(2005, JAP), Wang et al.(2005, JAP)_혁신, 고혜원(2014), 동가함(2020), 최성표(2015), 황범순(2022) / 전수 보강v3: 이준형(2013)', verdict: 'moderate' },
@@ -2245,7 +2271,7 @@ const PaperCompass = ({ onBack }) => {
 '태도→지속사용의도': { count: 1, sources: '안현경(2024) / Ajzen(1991)', verdict: 'emerging' },
 '주관적 규범→지속사용의도': { count: 1, sources: '안현경(2024) / Ajzen(1991)', verdict: 'emerging' },
 '지각된 행동통제→지속사용의도': { count: 1, sources: '안현경(2024) / Ajzen(1991)', verdict: 'emerging' },
-'지각된 가치→만족도': { count: 1, sources: '안현경(2024), 선덕길(2024)', verdict: 'emerging' },
+'지각된 가치→만족도': { count: 1, sources: '안현경(2024), 선덕길(2024) / 타교: 김진유(2025)', verdict: 'emerging' },
 '지각된 가치→지속사용의도': { count: 1, sources: '안현경(2024), 선덕길(2024), 장민흔(2020) / Kim et al.(2007)', verdict: 'emerging' },
 '지각된 비용→지각된 가치': { count: 1, sources: '선덕길(2024) / Kim et al.(2007)', verdict: 'emerging' },
 '프라이버시 보안위험→지각된 가치': { count: 1, sources: '선덕길(2024) / Dinev & Hart(2006)', verdict: 'emerging' },
@@ -2321,7 +2347,7 @@ const PaperCompass = ({ onBack }) => {
 '지각된 유용성→지속적 사용 의도': { count: 1, sources: 'LI XIAOQIAN(2025) / Davis(1989) / 전수 보강: 김기동(2024), 노옥(2025), 선덕길(2024), 안현경(2024), 이진(2024)', verdict: 'emerging' },
 '디지털 리터러시→지속적 사용 의도': { count: 1, sources: 'LI XIAOQIAN(2025) / Ng(2012)', verdict: 'emerging' },
 '기술 불안→지속적 사용 의도': { count: 1, sources: 'LI XIAOQIAN(2025) / Meuter et al.(2003)', verdict: 'emerging' },
-'생성형AI서비스특성→지각된 가치': { count: 1, sources: '안현경(2024), 선덕길(2024), 장민흔(2020), 배범진(2022) / Kim, Chan & Gupta(2007), Zeithaml(1988)', verdict: 'emerging' },
+'생성형AI서비스특성→지각된 가치': { count: 1, sources: '안현경(2024), 선덕길(2024), 장민흔(2020), 배범진(2022) / Kim, Chan & Gupta(2007), Zeithaml(1988) / 타교: 김진유(2025)', verdict: 'emerging' },
 '생성형AI서비스특성→신뢰': { count: 1, sources: '배범진(2022), 전용식(2025) / Komiak & Benbasat(2006), Mayer et al.(1995)', verdict: 'emerging' },
 '생성형AI서비스특성→사용자 만족': { count: 1, sources: '전용식(2025), 선덕길(2024), 배범진(2022) / Oliver(1980), Bhattacherjee(2001)', verdict: 'emerging' },
 '생성형AI서비스특성→만족도': { count: 0, sources: '안현경(2024), 김도우(2025), 선덕길(2024) / Bhattacherjee(2001)', verdict: 'emerging' },
@@ -2736,6 +2762,14 @@ const PaperCompass = ({ onBack }) => {
   const _lookupCache = React.useRef({});
   // dbVersion 바뀌면 캐시 초기화
   React.useEffect(() => { _lookupCache.current = {}; }, [dbVersion]);
+  // [2026-12-12] 한정어(AI·생성형AI·ChatGPT·학업적 등)가 앞에 붙어 개념이 달라진 변수쌍 판별
+  const _isQualifiedDistinct = (a, b) => {
+    const A = String(a || '').replace(/\s+/g, ''), B = String(b || '').replace(/\s+/g, '');
+    if (!A || !B || A === B) return false;
+    const L = A.length > B.length ? A : B, S = A.length > B.length ? B : A;
+    if (!L.endsWith(S)) return false;
+    return /^(AI|생성형AI|ChatGPT|챗GPT|GPT|AI활용교육|관광AI|디지털전환|학업적)$/i.test(L.slice(0, L.length - S.length));
+  };
   const _lookupPairDB = (fromVar, toVar) => {
     const cacheKey = fromVar + '→' + toVar;
     if (_lookupCache.current[cacheKey] !== undefined) return _lookupCache.current[cacheKey];
@@ -2767,8 +2801,9 @@ const PaperCompass = ({ onBack }) => {
           const [dbIv, dbDv] = arr;
           const normDbIv = _normalizeForSearch(dbIv);
           const normDbDv = _normalizeForSearch(dbDv);
-          const ivMatch = dbIv === fp || normDbIv === normFp || (fp.length >= 2 && (dbIv.includes(fp) || fp.includes(dbIv)));
-          const dvMatch = dbDv === tp || normDbDv === normTp || (tp.length >= 2 && (dbDv.includes(tp) || tp.includes(dbDv)));
+          // [2026-12-12] 'AI자기효능감'과 '자기효능감'처럼 한정어가 붙은 별개 개념은 부분일치로 섞지 않음 (오귀속 방지)
+          const ivMatch = dbIv === fp || normDbIv === normFp || (fp.length >= 2 && (dbIv.includes(fp) || fp.includes(dbIv)) && !_isQualifiedDistinct(dbIv, fp));
+          const dvMatch = dbDv === tp || normDbDv === normTp || (tp.length >= 2 && (dbDv.includes(tp) || tp.includes(dbDv)) && !_isQualifiedDistinct(dbDv, tp));
           if (ivMatch && dvMatch) addEntry(dbKey);
         }
       }
@@ -8624,6 +8659,25 @@ const PaperCompass = ({ onBack }) => {
   };
 
     const subFactorTheory = {
+    // === [2026-12-14] 원문 공개본 기반 ===
+    'AI리터러시': {
+      options: [
+        { name: 'AI 리터러시 (단일차원, 12문항)', scholar: '윤종현(2025), 김성희(2023), 고윤정(2022), 이철승·백혜진(2022)', scale: '윤종현(2025) AI 리터러시 12문항 (리커트 5점, α=.960)', answer: '' },
+      ],
+      defaultSelected: [0],
+    },
+    '정책기대': {
+      options: [
+        { name: '정책기대 (단일차원, 3문항)', scholar: 'Stoneman(1987), Rogers(2003), 김광재(2009), 정양범(2024)', scale: '정양범(2024) 정책기대 3문항 (α=.774)', answer: '' },
+      ],
+      defaultSelected: [0],
+    },
+    'ChatGPT이용의도': {
+      options: [
+        { name: 'ChatGPT 이용의도 (단일차원, 4문항)', scholar: 'Davis(1989), Venkatesh et al.(2012), 정양범(2024)', scale: '정양범(2024) 이용의도 4문항 (α=.837)', answer: '' },
+      ],
+      defaultSelected: [0],
+    },
     '변혁적리더십': {
       options: [
         { name: '카리스마(이상화된 영향력)', scholar: 'Bass(1985), 김종현(2011), 전공중(2020), Bass & Avolio(1990), 이광수(2012), Avolio & Bass(1995), Neider & Schriesheim(2011), 구현회(2008), 김미화(2011), 변재우(2016), 윤인한(2015), 정정식(2015)', scale: 'MLQ(Multifactor Leadership Questionnaire)', answer: 'Bass(1985)의 변혁적리더십 이론에서 제시한 4개 하위요인(이상화된 영향력, 영감적 동기부여, 지적 자극, 개별적 배려)을 채택하였으며, 이는 국내외 선행연구에서 가장 널리 사용되는 분류입니다.' },
@@ -11178,6 +11232,28 @@ const PaperCompass = ({ onBack }) => {
 
   // ── 참고문헌 DB: 논문 제목 포함 (dbStats 동적 집계 기반) ──
   const referenceDB = {
+'윤종현(2025)': { title: '기술수용모델을 활용한 AI 기술이 사용의도에 미치는 영향에 관한 연구: AI 리터러시의 매개효과 검증을 중심으로', source: '한성대학교 지식서비스&컨설팅대학원 석사학위논문', type: '타교석사', author: '윤종현', year: '2025' },
+'김영수(2024)': { title: '생성형 AI 도입에 영향을 미치는 요인에 관한 실증연구: 중소기업의 AI TRiSM을 중심으로', source: '숭실대학교 박사학위논문 (RISS 검증: control_no=36df9fc88645ba76ffe0bdc3ef48d419)', type: '타교박사', author: '김영수', year: '2024' },
+'윤성임(2024)': { title: '생성형AI(GenAI) 서비스 사용의도에 미치는 영향에 관한 연구: 확장된 통합기술수용이론(UTAUT2) 중심으로', source: '동국대학교 박사학위논문 (RISS 검증: control_no=bf2b74d326904351ffe0bdc3ef48d419)', type: '타교박사', author: '윤성임', year: '2024' },
+'김보람(2026)': { title: '생성형 AI 속성과 개인 특성 및 기술수용모델(TAM)의 구조적 관계 연구: 미용 전공자를 중심으로', source: '영산대학교 박사학위논문 (RISS 검증: control_no=d8fbdc637146d217ffe0bdc3ef48d419)', type: '타교박사', author: '김보람', year: '2026' },
+'김진유(2025)': { title: '생성형 AI 서비스 특성과 지각된 효용성 및 희생이 지각된 가치와 만족도에 미치는 영향: 챗GPT 사용자 중심의 가치기반 수용모형(VAM) 적용', source: '한성대학교 박사학위논문 (RISS 검증: control_no=e9f027788e24e09affe0bdc3ef48d419)', type: '타교박사', author: '김진유', year: '2025' },
+'이윤희(2023)': { title: '생성형 AI 사용의 선행요인 및 결과에 관한 연구: 메타인지의 조절효과를 중심으로', source: '국민대학교 박사학위논문 (RISS 검증: control_no=9a3dae6890b66cdaffe0bdc3ef48d419)', type: '타교박사', author: '이윤희', year: '2023' },
+'라동기(2026)': { title: '생성형AI특성과 디지털사용자특성이 활용적·탐험적혁신을 통하여 개인창의성에 미치는 영향: 메타인지 집단 비교', source: '대전대학교 박사학위논문 (RISS 검증: control_no=c5aea98e5bfa9c82ffe0bdc3ef48d419)', type: '타교박사', author: '라동기', year: '2026' },
+'설영영(2026)': { title: 'AI 리터러시가 대학생의 혁신행동에 미치는 영향: AI 수용도와 AI 자기효능감의 순차적 매개효과', source: '우석대학교 박사학위논문 (RISS 검증: control_no=695437ab99d32d70ffe0bdc3ef48d419)', type: '타교박사', author: '설영영', year: '2026' },
+'오수경(2026)': { title: '중국 대학생의 AI리터러시가 혁신행동에 미치는 영향: 자기조절학습과 비판적 사고의 매개효과', source: '중부대학교 박사학위논문 (RISS 검증: control_no=8ec73456afd7c7a8ffe0bdc3ef48d419)', type: '타교박사', author: '오수경', year: '2026' },
+'권유인(2026)': { title: '델파이 기법을 활용한 관광 AI리터러시 척도 개발과 AI 사용자 경험 만족을 통한 관광 행동의도 연구', source: '계명대학교 박사학위논문 (RISS 검증: control_no=94a49c0aa7b7f39cffe0bdc3ef48d419)', type: '타교박사', author: '권유인', year: '2026' },
+'구병주(2026)': { title: '중소벤처기업 직장인의 AI리터러시, 멀티페르소나와 조직요인이 사내기업가행동에 미치는 영향: 창의성의 매개효과', source: '호서대학교 박사학위논문 (RISS 검증: control_no=96f54cd1e7ec275cffe0bdc3ef48d419)', type: '타교박사', author: '구병주', year: '2026' },
+'톈웨이치(2025)': { title: '사회적 동기가 생성형 AI콘텐츠 수용에 미치는 영향: 준사회적 관계의 매개효과 및 AI리터러시의 조절효과', source: '호남대학교 박사학위논문 (RISS 검증: control_no=7e7a709b5930c09cffe0bdc3ef48d419)', type: '타교박사', author: '톈웨이치', year: '2025' },
+'왕설영(2026)': { title: 'AI 리터러시와 교사 직업 정체성이 학습몰입에 미치는 영향: 학업적 자기효능감의 매개효과', source: '명지대학교 박사학위논문 (RISS 검증: control_no=0d813e0a88a39d2dffe0bdc3ef48d419)', type: '타교박사', author: '왕설영', year: '2026' },
+'백성식(2024)': { title: '콜센터 상담사들의 기술 준비도가 AICC 사용 의도에 미치는 구조적인 영향', source: '강릉원주대학교 박사학위논문 (RISS 검증: control_no=9e7eb30dc39bd58cffe0bdc3ef48d419)', type: '타교박사', author: '백성식', year: '2024' },
+'최문천(2026)': { title: 'UTAUT 모형을 활용한 생성형 AI 디자인 도구 사용의도의 영향요인 연구: 디자인 전공 대학생 중심', source: '신라대학교 박사학위논문 (RISS 검증: control_no=4cf29cc1adbe0071ffe0bdc3ef48d419)', type: '타교박사', author: '최문천', year: '2026' },
+'정양범(2024)': { title: '정책기대와 혁신성이 ChatGPT 이용의도에 미치는 영향에 대한 구성 경로 연구: PLS 분석', source: '한성대학교 박사학위논문 (RISS 검증: control_no=8bb979b72a28642effe0bdc3ef48d419)', type: '타교박사', author: '정양범', year: '2024' },
+'정원석(2023)': { title: '소상공인의 디지털전환인식과 환경요인이 디지털전환행동에 미치는 영향: 디지털전환 수용의도의 매개효과와 연령의 조절효과', source: '호서대학교 박사학위논문 (RISS 검증: control_no=8e1bcdd09fdeffabffe0bdc3ef48d419)', type: '타교박사', author: '정원석', year: '2023' },
+'안재석(2026)': { title: '소상공인의 디지털전환 수용 요인이 성과 기대에 미치는 영향: 테크노스트레스의 매개효과', source: '계명대학교 박사학위논문 (RISS 검증: control_no=69445b92d12c7a6bffe0bdc3ef48d419)', type: '타교박사', author: '안재석', year: '2026' },
+'김성곤(2026)': { title: '디지털전환 은행 종사자의 생성형 AI 서비스 지속사용의도에 대한 결정요인 연구: 과업기술적합모형(TTF)·후기수용모형(PAM) 통합', source: '계명대학교 박사학위논문 (RISS 검증: control_no=8cf5e058374ebe61ffe0bdc3ef48d419)', type: '타교박사', author: '김성곤', year: '2026' },
+'임윤환(2025)': { title: 'ICT기반 노인돌봄서비스 종사자의 디지털 전환 수용행동 모형 연구: 통합기술수용이론(UTAUT) 기반', source: '위덕대학교 박사학위논문 (RISS 검증: control_no=f701b2570fa2a27fffe0bdc3ef48d419)', type: '타교박사', author: '임윤환', year: '2025' },
+'박재훈(2026)': { title: '식품제조기업 제조 디지털 전환 수용 결정요인에 관한 실증 연구', source: '한국기술교육대학교 박사학위논문 (RISS 검증: control_no=9859c661d5135cdcffe0bdc3ef48d419)', type: '타교박사', author: '박재훈', year: '2026' },
+'장수빈(2025)': { title: '초등교사의 디지털리터러시 역량과 ICT교사효능감, 교수역량이 AI활용교육 수용에 미치는 영향', source: '성균관대학교 박사학위논문 (RISS 검증: control_no=0d404d78d5582f6cffe0bdc3ef48d419)', type: '타교박사', author: '장수빈', year: '2025' },
 'Allen & Meyer(1990)': { title: 'The measurement and antecedents of affective, continuance and normative commitment to the organization', source: 'J. Occ. Psych', type: '해외원전', author: 'Allen & Meyer', year: '1990' },
 'Allen & Meyer(1991)': { title: 'A three-component conceptualization of organizational commitment', source: 'HRM Review', type: '해외원전', author: 'Allen & Meyer', year: '1991' },
 'Baer & Frese(2003)': { title: 'Innovation is not enough: Climates for initiative and psychological safety', source: 'J. Org. Behavior', type: '해외' },
@@ -15567,6 +15643,41 @@ const PaperCompass = ({ onBack }) => {
     // 설문 문항 DB: 하위요인별 문항 (선행연구 척도 기반)
   // 구조: { 변수명: { 하위요인명: [문항1, 문항2, ...], ... } }
   const surveyItemsByFactor = {
+    // === [2026-12-14] 원문 공개본에서 추출한 실제 측정문항 (문항 창작 없음) ===
+    'AI리터러시': {
+      // 출처: 윤종현(2025), 「기술수용모델을 활용한 AI 기술이 사용의도에 미치는 영향에 관한 연구: AI 리터러시의 매개효과 검증을 중심으로」, 한성대학교 지식서비스&컨설팅대학원 석사학위논문, 부록 Q4 (원문: dspace.hansung.ac.kr/handle/2024.oak/6706) — 12문항, 리커트 5점, Cronbach α=.960, CR=.953, AVE=.629
+      'AI 리터러시 (단일차원, 12문항)': [
+        '나는 AI가 응답한 정보를 이해할 수 있다',
+        '나는 AI가 무엇인지 설명할 수 있다',
+        '나는 어떻게 AI를 이용해 내게 도움이 되는 정보를 요구할 수 있는지 알고 있다',
+        '나는 AI가 응답한 정보가 믿을 만한지 않은지 판단할 수 있다',
+        '나는 AI를 통해 얻은 정보가 나의 상황에 적용가능한지 선별할 수 있다',
+        '나는 AI를 통해 목적에 맞는 정보를 수집하고 판단할 수 있다',
+        '나는 AI를 통해 얻은 정보를 필요한 순간에 적절하게 활용할 수 있다',
+        '나는 AI를 통해 나에게 가장 도움이 되는 정보가 무엇인지 구분할 수 있다',
+        '나는 AI를 통해 빠른 시간 내에 필요한 정보를 찾을 수 있다',
+        '나는 AI를 통해 다양한 생각과 의견을 검색할 수 있다',
+        '나는 AI 결과물에 대해 그대로 받아들이는 것이 아니라 해석이 필요하다는 것을 이해하고 있다',
+        '나는 AI가 응답한 정보가 거짓이거나 오류일 수 있다는 것을 이해하고 있다',
+      ],
+    },
+    '정책기대': {
+      // 출처: 정양범(2024), 「정책기대와 혁신성이 ChatGPT 이용의도에 미치는 영향에 대한 구성 경로 연구」, 한성대학교 대학원 박사학위논문, 부록 설문지·표 4-5 (원문: dspace.hansung.ac.kr/handle/2024.oak/8368) — 부록 4문항 중 최종 분석 3문항(정책기대4 제외), Cronbach α=.774, CR=.869, AVE=.688
+      '정책기대 (단일차원, 3문항)': [
+        '현재 정부의 정책 환경이 챗GPT 기술의 개발과 보급에 긍정적인 영향을 미칠 것으로 예상하십니까?',
+        '당신은 정부나 국제기구 차원의 챗GPT 기술과 보급에 대한 지원이 계속해서 증가할 것으로 예상하십니까?',
+        '당신은 정책 수립자들이 챗GPT 기술 발전과 보급을 적극적으로 추진할 것으로 예상하십니까?',
+      ],
+    },
+    'ChatGPT이용의도': {
+      // 출처: 정양범(2024), 「정책기대와 혁신성이 ChatGPT 이용의도에 미치는 영향에 대한 구성 경로 연구」, 한성대학교 대학원 박사학위논문, 부록 설문지·표 4-5 (원문: dspace.hansung.ac.kr/handle/2024.oak/8368) — 4문항, Cronbach α=.837, CR=.891, AVE=.673 (문항 1의 '사용할 할'은 원문 오탈자를 바로잡음)
+      'ChatGPT 이용의도 (단일차원, 4문항)': [
+        '당신은 챗GPT를 일상생활과 관련해서도 사용할 생각인가요?',
+        '앞으로도 당신의 업무나 학습에 챗GPT를 더 자주 이용할 계획이십니까?',
+        '당신은 챗GPT를 미래에도 계속 사용할 의사가 있습니까?',
+        '챗GPT를 사용하면 업무수행에 대한 자신감이 더 생길 것이라고 생각하십니까?',
+      ],
+    },
     '변혁적리더십': {
       // ── MLQ-5X (Multifactor Leadership Questionnaire 5X) — Bass & Avolio(1990, 1995) ──
       // 4 하위요인 × 5문항 = 20문항. 한국적용: 이광수(2012, α=0.929), 박인규(2022), 김종현(2011), 김미화(2011), 변재우(2016), 윤인한(2015), 정정식(2015), 구현회(2008)
@@ -23433,6 +23544,25 @@ const PaperCompass = ({ onBack }) => {
 
   // ── 조작적 정의 DB ──
   const operationalDefDB = {
+    // === [2026-12-14] 원문 공개본의 조작적 정의 표에서 인용 ===
+    'AI리터러시': {
+      definition: 'AI 리터러시란 AI 기술과 각종 응용 프로그램을 이해, 활용하는 데 필요한 지식, 기술 및 윤리적 인식을 포함하는 포괄적 개념을 의미하며, 기술적 이해를 넘어 비판적 사고, 윤리적 고려 및 AI의 광범위한 사회적 영향에 대한 인식을 포함하는 다차원적 개념을 의미한다.',
+      scholar: '김성희(2023), 고윤정(2022), 이철승·백혜진(2022); 윤종현(2025) [표 3-1]',
+      measurement: '윤종현(2025)이 사용한 AI 리터러시 12문항(리커트 5점 척도, Cronbach α=.960)을 사용하였다.',
+      factors: '단일차원 12문항으로 구성하였다.',
+    },
+    '정책기대': {
+      definition: '정책기대란 정부 및 기업이 정책적 지원을 제공함에 따라 다양한 혜택을 얻게 될 것이란 기대의 정도를 의미한다.',
+      scholar: 'Stoneman(1987), Rogers(2003), 김광재(2009); 정양범(2024) [표 3-2]',
+      measurement: '정양범(2024)이 사용한 정책기대 3문항(리커트 5점 척도, Cronbach α=.774)을 사용하였다.',
+      factors: '단일차원 3문항으로 구성하였다.',
+    },
+    'ChatGPT이용의도': {
+      definition: 'ChatGPT 이용의도란 사용자가 ChatGPT를 지속적으로 이용할 의도를 의미한다.',
+      scholar: 'Davis(1989), Venkatesh et al.(2012); 정양범(2024) [표 3-2]',
+      measurement: '정양범(2024)이 사용한 이용의도 4문항(리커트 5점 척도, Cronbach α=.837)을 사용하였다.',
+      factors: '단일차원 4문항으로 구성하였다.',
+    },
     '변혁적리더십': {
       definition: '변혁적리더십이란 리더가 구성원에게 비전을 제시하고 지적 자극과 개별적 배려를 통해 구성원의 기대 이상의 성과를 이끌어내는 리더십을 의미한다.',
       scholar: 'Bass(1985)',
@@ -24477,6 +24607,29 @@ const PaperCompass = ({ onBack }) => {
 
   // ── 개별 논문 상세정보 DB (연구자별) ──
   const paperDetailDB = {
+'윤종현(2025)': { subject: '기술수용모델을 활용한 AI 기술이 사용의도에 미치는 영향에 관한 연구: AI 리터러시의 매개효과 검증을 중심으로', sample: '전국 20세 이상 성인 312명 온라인 설문 (2024.11.28~12.6), SPSS 27·AMOS 29', region: '국내', iv: '사용용이성, 지각된 유용성', mv: 'AI리터러시', dv: '사용의도', result: '사용용이성·지각된 유용성→AI리터러시(+), AI리터러시→사용의도(+), AI리터러시의 매개효과 유의 (한성대학교 석사, 원문 확인: dspace.hansung.ac.kr/handle/2024.oak/6706)' },
+// === [2026-12-12] AI·기술 변수 타대학 박사논문 21편 (RISS 초록 전수 검증, control_no 기재, 가상 데이터 없음) ===
+'김영수(2024)': { subject: '생성형 AI 도입에 영향을 미치는 요인에 관한 실증연구: 중소기업의 AI TRiSM을 중심으로', sample: '중소기업 구성원 400명 설문', region: '국내', iv: 'AI TRiSM 특성(신뢰, 위험, 보안)', mv: '신뢰 인식', dv: '생성형AI 도입의도', result: '신뢰·위험·보안 특성이 신뢰 인식을 매개로 생성형AI 도입에 영향(기술수용모델 적용) (숭실대학교 박사, RISS 검증: control_no=36df9fc88645ba76ffe0bdc3ef48d419)' },
+'윤성임(2024)': { subject: '생성형AI(GenAI) 서비스 사용의도에 미치는 영향에 관한 연구: 확장된 통합기술수용이론(UTAUT2) 중심으로', sample: '일반 사용자 설문, SmartPLS 3.3.3 SEM', region: '국내', iv: 'UTAUT2 요인(성과기대·노력기대·사회적영향·촉진조건·쾌락적동기 등) + 사용자요인', mv: '사용의도', dv: '사용행동', result: '기능적·심리적 요인이 생성형AI 사용의도·사용행동에 미치는 영향 검증 (SmartPLS 구조방정식) (동국대학교 박사, RISS 검증: control_no=bf2b74d326904351ffe0bdc3ef48d419)' },
+'김보람(2026)': { subject: '생성형 AI 속성과 개인 특성 및 기술수용모델(TAM)의 구조적 관계 연구: 미용 전공자를 중심으로', sample: '미용 전공 대학생·현장종사자 510명, SPSS/AMOS SEM (FGI 혼합설계)', region: '국내', iv: '생성형AI 속성, 개인특성(자기효능감, AI창의성, 사회적영향)', mv: '지각된 용이성, 지각된 유용성, 수용태도', dv: '행동의도', result: '생성형AI속성·자기효능감→용이성(+), AI창의성·사회적영향→유용성(+), 유용성이 수용태도 형성에 최대 영향 (영산대학교 박사, RISS 검증: control_no=d8fbdc637146d217ffe0bdc3ef48d419)' },
+'김진유(2025)': { subject: '생성형 AI 서비스 특성과 지각된 효용성 및 희생이 지각된 가치와 만족도에 미치는 영향: 챗GPT 사용자 중심의 가치기반 수용모형(VAM) 적용', sample: '챗GPT 사용자 설문 (VAM 적용)', region: '국내', iv: '생성형AI 서비스특성(개인화, 상호작용성, 맥락인지, 정보품질, 학습용이성)', mv: '지각된 효용성, 지각된 희생, 지각된 가치', dv: '만족도', result: '서비스특성→지각된 효용/희생→지각된 가치→만족도 경로 검증 (VAM, 디지털라이프스타일 결합) (한성대학교 박사, RISS 검증: control_no=e9f027788e24e09affe0bdc3ef48d419)' },
+'이윤희(2023)': { subject: '생성형 AI 사용의 선행요인 및 결과에 관한 연구: 메타인지의 조절효과를 중심으로', sample: '직장인 설문 (영문 학위논문)', region: '국내', iv: '생성형AI-과업적합성, 생성형AI효능감, 과업지식', mv: '생성형AI 사용', dv: '생성성과(generativity performance)', result: '선행요인→생성형AI 사용→생성성과, 메타인지의 조절효과 검증 (국민대학교 박사, RISS 검증: control_no=9a3dae6890b66cdaffe0bdc3ef48d419)' },
+'라동기(2026)': { subject: '생성형AI특성과 디지털사용자특성이 활용적·탐험적혁신을 통하여 개인창의성에 미치는 영향: 메타인지 집단 비교', sample: '기업 구성원 397명, 2차계층 구성개념·다집단분석', region: '국내', iv: '생성형AI특성(개인화·상호작용성·맥락인지), 디지털사용자특성(개방성·자기효능감·혁신성)', mv: '활용적혁신, 탐험적혁신', dv: '개인창의성', result: '메타인지 고집단에서만 생성형AI특성→혁신→창의성 경로 유의 (인지적 조절능력 동반 필요) (대전대학교 박사, RISS 검증: control_no=c5aea98e5bfa9c82ffe0bdc3ef48d419)' },
+'설영영(2026)': { subject: 'AI 리터러시가 대학생의 혁신행동에 미치는 영향: AI 수용도와 AI 자기효능감의 순차적 매개효과', sample: '중국 대학생 205명 온라인 설문, SEM+부트스트랩', region: '국내', iv: 'AI리터러시', mv: 'AI수용도, AI자기효능감(순차매개)', dv: '혁신행동', result: 'AI리터러시→혁신행동(+), AI수용도·AI자기효능감의 순차적 매개효과 확인 (우석대학교 박사, RISS 검증: control_no=695437ab99d32d70ffe0bdc3ef48d419)' },
+'오수경(2026)': { subject: '중국 대학생의 AI리터러시가 혁신행동에 미치는 영향: 자기조절학습과 비판적 사고의 매개효과', sample: '중국 10개 대학 학부생 565명', region: '국내', iv: 'AI리터러시', mv: '자기조절학습, 비판적사고', dv: '혁신행동', result: 'AI리터러시→혁신행동, 자기조절학습·비판적사고 매개, 평가·보상 지각 다집단 비교 (중부대학교 박사, RISS 검증: control_no=8ec73456afd7c7a8ffe0bdc3ef48d419)' },
+'권유인(2026)': { subject: '델파이 기법을 활용한 관광 AI리터러시 척도 개발과 AI 사용자 경험 만족을 통한 관광 행동의도 연구', sample: '델파이 척도개발 + 관광객 설문', region: '국내', iv: '관광 AI리터러시', mv: 'AI 사용자경험 만족', dv: '행동의도', result: '관광 AI리터러시 개념 정립·척도 개발 후 만족→행동의도 경로 실증 (계명대학교 박사, RISS 검증: control_no=94a49c0aa7b7f39cffe0bdc3ef48d419)' },
+'구병주(2026)': { subject: '중소벤처기업 직장인의 AI리터러시, 멀티페르소나와 조직요인이 사내기업가행동에 미치는 영향: 창의성의 매개효과', sample: '중소벤처기업 직장인 292명', region: '국내', iv: 'AI리터러시(이해·활용·평가), 멀티페르소나, 디지털·AI지원, 실패수용문화', mv: '창의성', dv: '사내기업가행동', result: '직접효과는 멀티페르소나·실패수용문화만 유의, AI리터러시는 창의성 매개 간접효과(IE=.156) (호서대학교 박사, RISS 검증: control_no=96f54cd1e7ec275cffe0bdc3ef48d419)' },
+'톈웨이치(2025)': { subject: '사회적 동기가 생성형 AI콘텐츠 수용에 미치는 영향: 준사회적 관계의 매개효과 및 AI리터러시의 조절효과', sample: '중국 GenAI 사용자 500부 배포 온라인 설문', region: '국내', iv: '사회적 동기', mv: '준사회적 관계(PSR)', dv: '생성형AI 콘텐츠 수용', result: '사회적동기→PSR→수용 연속 메커니즘, AI리터러시 3개 하위차원의 조절효과 검증 (호남대학교 박사, RISS 검증: control_no=7e7a709b5930c09cffe0bdc3ef48d419)' },
+'왕설영(2026)': { subject: 'AI 리터러시와 교사 직업 정체성이 학습몰입에 미치는 영향: 학업적 자기효능감의 매개효과', sample: '사범생 대상 설문, SEM', region: '국내', iv: 'AI리터러시, 교사 직업정체성', mv: '학업적 자기효능감', dv: '학습몰입', result: 'AI리터러시·직업정체성→학업적자기효능감(매개)→학습몰입 구조모형 검증 (명지대학교 박사, RISS 검증: control_no=0d813e0a88a39d2dffe0bdc3ef48d419)' },
+'백성식(2024)': { subject: '콜센터 상담사들의 기술 준비도가 AICC 사용 의도에 미치는 구조적인 영향', sample: '콜센터 상담사 설문 (TRI+TAM)', region: '국내', iv: '기술준비도(낙관성, 혁신성, 불편감, 불안감)', mv: '지각된 위험, 혁신제품에 대한 태도', dv: 'AICC 사용의도', result: '기술준비도 4요인→지각된 위험·태도→AI컨택센터 사용의도 구조 검증 (강릉원주대학교 박사, RISS 검증: control_no=9e7eb30dc39bd58cffe0bdc3ef48d419)' },
+'최문천(2026)': { subject: 'UTAUT 모형을 활용한 생성형 AI 디자인 도구 사용의도의 영향요인 연구: 디자인 전공 대학생 중심', sample: '디자인 전공 대학생 351명', region: '국내', iv: 'UTAUT(성과기대·노력기대·사회적영향·촉진조건), 개인혁신성', mv: '태도, 사용의도', dv: '사용행위', result: 'UTAUT+개인혁신성·태도 확장모형으로 생성형AI 디자인도구 수용 경로 검증 (태도 매개) (신라대학교 박사, RISS 검증: control_no=4cf29cc1adbe0071ffe0bdc3ef48d419)' },
+'정양범(2024)': { subject: '정책기대와 혁신성이 ChatGPT 이용의도에 미치는 영향에 대한 구성 경로 연구: PLS 분석', sample: '직장인 300명 중 278명 (NCA 이상치 제거), PLS-SEM', region: '국내', iv: '정책기대, 혁신성, 주관적 규범', mv: '인지된 유용성, 쾌락적 동기', dv: 'ChatGPT 이용의도', result: '혁신성·정책기대·주관적규범·쾌락적동기·인지된유용성→이용의도(+), MZ세대 조절효과 (한성대학교 박사, RISS 검증: control_no=8bb979b72a28642effe0bdc3ef48d419)' },
+'정원석(2023)': { subject: '소상공인의 디지털전환인식과 환경요인이 디지털전환행동에 미치는 영향: 디지털전환 수용의도의 매개효과와 연령의 조절효과', sample: '전국 소상공인 설문', region: '국내', iv: '디지털전환인식(인지·기대·우려), 환경요인(정부지원·디지털환경변화·경쟁자압력)', mv: '디지털전환 수용의도', dv: '디지털전환행동', result: '인식·환경요인→수용의도(매개)→전환행동, 연령의 조절된 매개효과 검증 (호서대학교 박사, RISS 검증: control_no=8e1bcdd09fdeffabffe0bdc3ef48d419)' },
+'안재석(2026)': { subject: '소상공인의 디지털전환 수용 요인이 성과 기대에 미치는 영향: 테크노스트레스의 매개효과', sample: '소상공인 250명 (2025.7~9), SPSS 다중회귀+Baron&Kenny 매개분석', region: '국내', iv: '디지털전환 수용요인(노력기대, 사회적영향, 지식수준)', mv: '테크노스트레스', dv: '성과기대(경제성, 효율성, 다양성)', result: '사회적영향만 테크노스트레스에 유의(+), 테크노스트레스→성과기대 3요인 모두 (+) (계명대학교 박사, RISS 검증: control_no=69445b92d12c7a6bffe0bdc3ef48d419)' },
+'김성곤(2026)': { subject: '디지털전환 은행 종사자의 생성형 AI 서비스 지속사용의도에 대한 결정요인 연구: 과업기술적합모형(TTF)·후기수용모형(PAM) 통합', sample: '국내 은행 종사자 279명, CB-SEM(AMOS 28)', region: '국내', iv: '과업특성(규제압력·업무복잡성·업무정확성), 기술특성(개인맞춤화·맥락인지·희소성·상호작용성)', mv: '과업기술적합(TTF), 기대일치·만족(PAM)', dv: '생성형AI 지속사용의도', result: '은행 특수맥락에서 TTF+PAM 통합모형으로 지속사용의도 결정요인 규명 (계명대학교 박사, RISS 검증: control_no=8cf5e058374ebe61ffe0bdc3ef48d419)' },
+'임윤환(2025)': { subject: 'ICT기반 노인돌봄서비스 종사자의 디지털 전환 수용행동 모형 연구: 통합기술수용이론(UTAUT) 기반', sample: '경북 ICT 노인돌봄 종사자 351명 우편설문, SPSS21+AMOS21', region: '국내', iv: 'UTAUT(성과기대, 노력기대, 사회적영향, 촉진조건)', mv: '수용의도', dv: '수용행동', result: '성과기대·노력기대·사회적영향→수용의도→수용행동 유의, 촉진조건 일부 경로 비유의 (위덕대학교 박사, RISS 검증: control_no=f701b2570fa2a27fffe0bdc3ef48d419)' },
+'박재훈(2026)': { subject: '식품제조기업 제조 디지털 전환 수용 결정요인에 관한 실증 연구', sample: '국내 식품제조기업 207개사 (TOE+TAM/UTAUT+혁신확산·저항·조직관성 결합)', region: '국내', iv: '기술·조직·환경(TOE) 맥락 요인', mv: '수용의도', dv: '제조 디지털전환 수용', result: 'TOE 결정요인→수용의도, 업력에 따른 조직관성의 영향 검증 (한국기술교육대학교 박사, RISS 검증: control_no=9859c661d5135cdcffe0bdc3ef48d419)' },
+'장수빈(2025)': { subject: '초등교사의 디지털리터러시 역량과 ICT교사효능감, 교수역량이 AI활용교육 수용에 미치는 영향', sample: '초등교사 설문 (AI 디지털교과서 도입 맥락)', region: '국내', iv: '디지털리터러시 역량, ICT교사효능감, 교수역량', mv: '지각된 유용성', dv: 'AI활용교육 수용의도', result: '3개 역량→지각된 유용성→AI활용교육 수용의도 경로 검증 (성균관대학교 박사, RISS 검증: control_no=0d404d78d5582f6cffe0bdc3ef48d419)' },
 '박진우(2025)': { subject: '직업능력개발훈련교사의 직무교육과 교육훈련전이 관계에서 자기효능감과 교육만족의 매개효과 연구: 정규직과 비정규직 비교분석', sample: '직업능력개발훈련 교사 425명 (500부 배포·435부 회수, 2023.4~6월, SPSS v21.0)', region: '국내', iv: '직무교육 구성요인 (직무관련성, 교수능력, 교육방법, 교육훈련환경, 목표설정)', mv: '자기효능감, 교육만족', dv: '교육훈련전이', result: '통합: 직무관련성·목표설정 → 교육훈련전이 (+) 유의 (교수능력·교육방법·교육훈련환경 비유의). 직무관련성·목표설정 → 자기효능감 (+). 전 요인 → 교육만족 (+). 정규직은 교육방법도 유의, 비정규직은 직무관련성·목표설정만 유의 — 정규/비정규 비교 (SVU 박사, 황찬규 지도, RISS 초록 검증)' },
 '김종훈(2025)_SVU': { subject: '딥러닝을 활용한 중소제조기업 프레스설비 전류파형 분석 및 특성 모델링에 관한 연구', sample: '자동차 시트용 프레스 부품 제조업체 테스트베드 (CT센서+라즈베리파이 엣지컴퓨팅)', region: '국내', iv: '전류파형 (비침습 CT센서 수집)', mv: '', dv: '설비 상태분류(5클래스)·생산 제품 식별', result: 'DTW+KMeans 비지도 군집화와 LSTM 지도학습 결합 이중단계(Two-step) 분석. 정규화 혼동행렬·F1-score로 평가. 전류파형 단일 신호로 상태분류·제품식별 동시 수행 통합모델 제시 (SVU 박사, 황찬규 지도, 공학 실증 — 변수쌍 페어 부적합 유형)' },
 // === [2026-12-12] 황찬규 교수 2026년 지도 박사논문 (RISS 초록 기반, 가상 데이터 없음) ===
@@ -25885,8 +26038,9 @@ const PaperCompass = ({ onBack }) => {
         // ── (A) 논문 자체의 변수 매칭 ──
         const vars = (p.variables || []).filter(v => v.name);
         const varNames = vars.map(v => v.name);
-        const hasFrom = varNames.some(n => n === fromVar || fromVar.includes(n) || n.includes(fromVar));
-        const hasTo = varNames.some(n => n === toVar || toVar.includes(n) || n.includes(toVar));
+        // [2026-12-12] 한정어가 붙은 별개 개념(AI자기효능감 vs 자기효능감)은 부분일치에서 제외 — 오귀속 방지
+        const hasFrom = varNames.some(n => n === fromVar || ((fromVar.includes(n) || n.includes(fromVar)) && !_isQualifiedDistinct(n, fromVar)));
+        const hasTo = varNames.some(n => n === toVar || ((toVar.includes(n) || n.includes(toVar)) && !_isQualifiedDistinct(n, toVar)));
         if (hasFrom && hasTo) {
           // 저자 또는 연도 정보 누락 시 표에서 제외 (?(?)) 같은 무의미한 행 방지)
           if (!p.authors || !p.year) return;
@@ -25914,8 +26068,8 @@ const PaperCompass = ({ onBack }) => {
         const priorStudies = p.priorStudies || [];
         priorStudies.forEach(study => {
           // 변수명 부분 매칭: "자기효능감" ⊂ fromVar 또는 fromVar ⊂ study.fromVar
-          const matchFrom = study.fromVar === fromVar || fromVar.includes(study.fromVar) || study.fromVar.includes(fromVar);
-          const matchTo = study.toVar === toVar || toVar.includes(study.toVar) || study.toVar.includes(toVar);
+          const matchFrom = study.fromVar === fromVar || ((fromVar.includes(study.fromVar) || study.fromVar.includes(fromVar)) && !_isQualifiedDistinct(study.fromVar, fromVar));
+          const matchTo = study.toVar === toVar || ((toVar.includes(study.toVar) || study.toVar.includes(toVar)) && !_isQualifiedDistinct(study.toVar, toVar));
           if (!matchFrom || !matchTo) return;
           (study.entries || []).forEach(entry => {
             const rKey = entry.researcher.trim();
@@ -27898,7 +28052,10 @@ const PaperCompass = ({ onBack }) => {
       chip(list(selectedMediators, '매개 (선택)'), selectedMediators.length > 0, '#6A1B9A', '#F3E5F5'),
       arrow,
       chip(list(selectedDVs, '? 종속변수'), selectedDVs.length > 0, '#2E7D32', '#E8F5E9'),
-      selectedModerators.length > 0 && React.createElement("span", { className: "px-2 py-1 rounded-lg text-xs font-bold", style: { backgroundColor: '#FFF3E0', color: '#E65100' } }, "조절: ", selectedModerators.join(', '))
+      selectedModerators.length > 0 && React.createElement("span", { className: "px-2 py-1 rounded-lg text-xs font-bold", style: { backgroundColor: '#FFF3E0', color: '#E65100' } }, "조절: ", selectedModerators.join(', ')),
+      React.createElement("button", { onClick: () => { try { pcExportWork(); } catch (e) {} },
+        title: '내 작업을 .json 파일로 저장 — 다른 컴퓨터에서 홈 화면의 [작업 파일 불러오기]로 이어서 할 수 있어요',
+        style: { marginLeft: 'auto', padding: '4px 10px', borderRadius: '8px', fontSize: '11px', fontWeight: 'bold', color: '#1F3864', background: '#EEF3FB', border: '1px solid #C9D8EF', cursor: 'pointer' } }, "💾 파일로 저장")
     );
   };
 
@@ -27912,6 +28069,9 @@ const PaperCompass = ({ onBack }) => {
       { label: 'AI·기술 도입?', cats: ['기술/디지털'] },
       { label: '성과·일 태도?', cats: ['성과/혁신', '직무/경력'] },
       { label: '고객·서비스?', cats: ['소비자/마케팅', '서비스/품질'] },
+      { label: '교육·배움?', cats: ['교육/학습'] },
+      { label: '창업?', cats: ['창업'] },
+      { label: '그 외 주제?', cats: ['기타'] },
     ];
     const roleInfo = {
       1: { q: '무엇의 영향을 연구하고 싶으세요?', items: () => getIVs(), isSel: n => selectedIVs.includes(n), toggle: n => selectedIVs.includes(n) ? setSelectedIVs(selectedIVs.filter(x => x !== n)) : setSelectedIVs([...selectedIVs, n]) },
@@ -28821,12 +28981,80 @@ const PaperCompass = ({ onBack }) => {
   // ══════════════════════════════════════════════════════
   //  STEP 5: 연구모형 다이어그램
   // ══════════════════════════════════════════════════════
+  // ★ [2026-12-12] 중복 모형 검사 — 선택 변수와 동일/유사 구성의 선배 논문 탐지 (paperDetailDB 기반)
+  const renderModelOverlapPanel = () => {
+    try {
+      const norm = (s) => (s || '').replace(/\s+/g, '');
+      const tokenize = (s) => (s || '').replace(/\([^)]*\)/g, ' ').split(/[,·;\/]/).map(t => norm(t)).filter(t => t.length >= 2);
+      const vMatch = (sel, tokens, raw) => { const s = norm(sel); if (!s) return false; return tokens.some(t => t.includes(s) || s.includes(t)) || norm(raw).includes(s); };
+      const results = [];
+      Object.entries(paperDetailDB || {}).forEach(([key, p]) => {
+        if (!p || (!p.iv && !p.dv)) return;
+        const ivTok = tokenize(p.iv), mvTok = tokenize(p.mv), dvTok = tokenize(p.dv);
+        const ivHit = selectedIVs.filter(v => vMatch(v, ivTok, p.iv));
+        const medHit = selectedMediators.filter(v => vMatch(v, mvTok, p.mv));
+        const dvHit = selectedDVs.filter(v => vMatch(v, dvTok, p.dv));
+        if (!dvHit.length && !ivHit.length && !medHit.length) return;
+        const full = selectedIVs.length > 0 && selectedDVs.length > 0 &&
+          ivHit.length === selectedIVs.length && dvHit.length === selectedDVs.length &&
+          (selectedMediators.length === 0 || medHit.length === selectedMediators.length);
+        let level = null;
+        if (full) level = '동일';
+        else if (dvHit.length > 0 && (ivHit.length >= 2 || (ivHit.length >= 1 && medHit.length >= 1))) level = '높음';
+        else if (dvHit.length > 0 && (ivHit.length >= 1 || medHit.length >= 1)) level = '부분';
+        if (!level) return;
+        results.push({ key, subject: p.subject || '', level, overlap: [...ivHit.map(v => v + '(독립)'), ...medHit.map(v => v + '(매개)'), ...dvHit.map(v => v + '(종속)')], score: (full ? 100 : 0) + ivHit.length * 3 + medHit.length * 2 + dvHit.length * 2 });
+      });
+      results.sort((a, b) => b.score - a.score);
+      const top = results.slice(0, 8);
+      const nDup = results.filter(r => r.level === '동일').length, nHigh = results.filter(r => r.level === '높음').length;
+      const headColor = nDup > 0 ? '#C62828' : nHigh > 0 ? '#B26A00' : '#2E7D32';
+      const headBg = nDup > 0 ? '#FDECEA' : nHigh > 0 ? '#FFF8E1' : '#EDF7EF';
+      const headMsg = nDup > 0 ? `⚠️ 변수 구성이 사실상 동일한 선배 논문이 ${nDup}편 있습니다 — 그대로 진행하면 중복연구 지적을 받을 수 있어요.`
+        : nHigh > 0 ? `주의: 변수 구성이 많이 겹치는 논문이 ${nHigh}편 있습니다. 차별화 포인트를 준비하세요.`
+        : results.length > 0 ? `변수가 일부 겹치는 논문 ${results.length}편 — 선행연구 근거로 활용하면 오히려 강점입니다.`
+        : '선택한 변수 구성과 겹치는 논문이 DB에 없습니다. (새로운 조합 — 선행연구 근거 확보에 더 신경 쓰세요)';
+      const lvStyle = { '동일': { c: '#C62828', bg: '#FDECEA', label: '모형 동일' }, '높음': { c: '#B26A00', bg: '#FFF8E1', label: '중복 높음' }, '부분': { c: '#2E75B6', bg: '#EEF3FB', label: '부분 겹침' } };
+      return React.createElement("div", { className: "mb-8 p-6 bg-white rounded-lg border-2 border-gray-200" },
+        React.createElement("h3", { className: "font-semibold mb-2", style: { color: '#1F3864' } }, "🔍 중복 모형 검사 — 같은 변수로 쓴 논문이 있을까?"),
+        React.createElement("div", { className: "p-3 rounded-lg mb-3", style: { backgroundColor: headBg, border: `1.5px solid ${headColor}44` } },
+          React.createElement("p", { className: "text-sm font-bold", style: { color: headColor } }, headMsg)),
+        top.length > 0 && React.createElement("div", { className: "space-y-2 mb-3" },
+          top.map((r, i) => React.createElement("div", { key: i, className: "p-3 rounded border-l-3", style: { backgroundColor: '#fafafa', borderLeft: `3px solid ${lvStyle[r.level].c}` } },
+            React.createElement("div", { className: "flex items-center gap-2 flex-wrap" },
+              React.createElement("span", { className: "text-xs font-bold px-2 py-0.5 rounded", style: { color: lvStyle[r.level].c, backgroundColor: lvStyle[r.level].bg } }, lvStyle[r.level].label),
+              React.createElement("span", { className: "text-sm font-semibold text-gray-800" }, r.key)),
+            r.subject && React.createElement("p", { className: "text-xs text-gray-600 mt-1" }, r.subject),
+            React.createElement("p", { className: "text-xs mt-1", style: { color: '#555' } }, "겹치는 변수: ", r.overlap.join(', '))))),
+        (nDup > 0 || nHigh > 0) && React.createElement("div", { className: "p-3 rounded-lg", style: { backgroundColor: '#F7FAFF', border: '1px solid #D6E3F3' } },
+          React.createElement("p", { className: "text-xs font-bold mb-1", style: { color: '#1F3864' } }, "💡 차별화 방법 (심사 대비)"),
+          React.createElement("p", { className: "text-xs text-gray-600", style: { lineHeight: '1.7' } },
+            "변수 구성이 같다고 표절은 아니지만, 심사에서 '선행연구와 무엇이 다른가'라는 질문을 반드시 받습니다. 차별화 방법: ① 연구 대상·산업을 바꾸기 (예: 중소기업 → 공공기관), ② 조절변수를 추가해 모형 확장, ③ 매개변수 교체·추가, ④ 겹치는 논문을 선행연구로 인용하고 결과 비교. 반대로 이 논문들은 가설 설정의 근거로 활용하면 강점이 됩니다.")),
+        // ★ 외부 DB 원클릭 검색 — RISS·Scholar·DBpia에 선택 변수 조합으로 바로 검색
+        (() => {
+          const kw = [...selectedIVs, ...selectedMediators, ...selectedDVs].filter(Boolean).join(' ');
+          if (!kw) return null;
+          const enc = encodeURIComponent(kw);
+          const extBtn = (label, url, c) => React.createElement("button", {
+            onClick: () => { try { window.open(url, '_blank', 'noopener'); } catch (e) {} },
+            style: { padding: '7px 14px', borderRadius: '8px', fontSize: '12px', fontWeight: 'bold', color: '#fff', backgroundColor: c, border: 'none', cursor: 'pointer' } }, label);
+          return React.createElement("div", { className: "p-3 rounded-lg mt-3", style: { backgroundColor: '#FFF', border: '1.5px dashed #B0BEC5' } },
+            React.createElement("p", { className: "text-xs font-bold mb-1", style: { color: '#1F3864' } }, "🌐 전국 DB에서 직접 확인 (1클릭 검색)"),
+            React.createElement("p", { className: "text-xs text-gray-500 mb-2" }, `내장 DB 밖의 논문은 앱이 자동 검사할 수 없어요. 아래 버튼을 누르면 내 변수 조합("${kw}")으로 각 사이트의 검색 결과가 새 창에 바로 열립니다.`),
+            React.createElement("div", { className: "flex gap-2 flex-wrap" },
+              extBtn('RISS에서 검색', `https://www.riss.kr/search/Search.do?query=${enc}`, '#1F6E43'),
+              extBtn('Google Scholar에서 검색', `https://scholar.google.com/scholar?hl=ko&q=${enc}`, '#4285F4'),
+              extBtn('DBpia에서 검색', `https://www.dbpia.co.kr/search/topSearch?searchOption=all&query=${enc}`, '#E8442E')));
+        })(),
+        React.createElement("p", { className: "text-xs text-gray-400 mt-2" }, `※ 본 검사는 내장 DB ${Object.keys(paperDetailDB || {}).length}편 기준입니다. 전국 학위논문 전체를 대신하지 않으므로, 최종 확인은 위 버튼으로 RISS·Scholar에서 꼭 검색해 보세요.`));
+    } catch (e) { return null; }
+  };
   const renderStep6 = () => {
     const hypotheses = generateHypotheses();
     return (
       React.createElement("div", {className: "w-full max-w-4xl mx-auto"}, React.createElement("h2", {className: "text-2xl font-bold mb-2", style: { color: '#1F3864' }}, "Step 6. 연구모형"), React.createElement("p", {className: "text-gray-600 mb-6"}, "선택한 변수를 기반으로 연구모형과 가설을 확인하세요."), React.createElement("div", {className: "mb-8 p-6 bg-white rounded-lg border-2 border-gray-200"}, React.createElement(ResearchModelSVG, null)), React.createElement("div", {className: "mb-8 p-6 bg-white rounded-lg border-2 border-gray-200"}, React.createElement("h3", {className: "font-semibold mb-4", style: { color: '#1F3864' }}, "연구가설"), React.createElement("div", {className: "space-y-3"}, hypotheses.map((hyp, i) => (
               React.createElement("div", {key: i, className: "flex gap-3 p-3 bg-gray-50 rounded"}, React.createElement("span", {className: "font-bold px-2 py-1 rounded text-white text-sm", style: { backgroundColor: '#2E75B6', minWidth: 40, textAlign: 'center' }}, hyp.match(/H\d+/)[0]), React.createElement("p", {className: "text-sm text-gray-700 flex-1"}, hyp))
-            )))), React.createElement("div", {className: "p-6 rounded-lg", style: { backgroundColor: '#F0F5FF', border: '2px solid #BBDEFB' }}, React.createElement("h3", {className: "font-semibold mb-3", style: { color: '#1F3864' }}, "논문 제목 제안"), React.createElement("p", {className: "text-gray-800 font-medium text-lg"}, generateThesisTitle())),
+            )))), renderModelOverlapPanel(), React.createElement("div", {className: "p-6 rounded-lg", style: { backgroundColor: '#F0F5FF', border: '2px solid #BBDEFB' }}, React.createElement("h3", {className: "font-semibold mb-3", style: { color: '#1F3864' }}, "논문 제목 제안"), React.createElement("p", {className: "text-gray-800 font-medium text-lg"}, generateThesisTitle())),
         React.createElement("div", {className: "mt-6"}, React.createElement(SimilarPaperSearch, { iv: selectedIVs.join(' '), ivs: selectedIVs, dvs: selectedDVs, mvs: selectedMediators, mods: selectedModerators, compact: false })))
     );
   };
@@ -31108,8 +31336,56 @@ const PaperCompass = ({ onBack }) => {
       const uncategorizedRefs = matched.filter(r => !categorized.has(r));
       const displayTotal = foreignRefs.length + svuRefs.length + journalRefs.length + otherUniRefs.length + uncategorizedRefs.length + unmatched.length;
 
+      // ★ [2026-12-12] Zotero 내보내기 (.ris) — DB의 실제 서지정보만 변환, 생성·추측 없음
+      const exportRIS = () => {
+        try {
+          const exportable = matched.filter(r => r.title && !_placeholderRx.test(r.title));
+          if (!exportable.length) { alert('내보낼 수 있는 참고문헌이 없습니다.'); return; }
+          const risType = (t) => /박사|석사|학위논문|타교/.test(t || '') ? 'THES'
+            : /단행본|도서/.test(t || '') ? 'BOOK'
+            : /보고서/.test(t || '') ? 'RPRT'
+            : /학술대회|학회발표/.test(t || '') ? 'CONF'
+            : /웹자료|블로그|보도자료/.test(t || '') ? 'ELEC'
+            : 'JOUR';
+          const lines = [];
+          exportable.forEach(r => {
+            const m = (r.key || '').match(/^(.+?)\(([12]\d{3})\)$/);
+            const authorsRaw = (r.author || (m ? m[1] : r.key) || '').trim();
+            const authors = authorsRaw.split(/\s*(?:,|&|·)\s*/).map(a => a.trim()).filter(a => a && !/^et al\.?$/i.test(a));
+            lines.push('TY  - ' + risType(r.type));
+            (authors.length ? authors : [authorsRaw]).forEach(a => lines.push('AU  - ' + a));
+            lines.push('PY  - ' + (r.year || (m ? m[2] : '')));
+            lines.push('TI  - ' + r.title);
+            if (r.source) {
+              if (risType(r.type) === 'THES') lines.push('PB  - ' + r.source);
+              else lines.push('T2  - ' + r.source);
+            }
+            if (/박사/.test(r.type || '')) lines.push('M3  - 박사학위논문');
+            else if (/석사/.test(r.type || '')) lines.push('M3  - 석사학위논문');
+            lines.push('LA  - ' + (/[가-힣]/.test(r.title) ? 'ko' : 'en'));
+            lines.push('ER  - ');
+            lines.push('');
+          });
+          const blob = new Blob(['﻿' + lines.join('\r\n')], { type: 'application/x-research-info-systems;charset=utf-8' });
+          const a = document.createElement('a');
+          a.href = URL.createObjectURL(blob);
+          a.download = `참고문헌_Zotero_${new Date().toISOString().slice(0, 10)}.ris`;
+          a.click();
+          const skipped = matched.length - exportable.length;
+          alert(`✅ ${exportable.length}건을 .ris 파일로 내보냈습니다.${skipped > 0 ? `\n(제목 미확인 ${skipped}건은 제외 — RISS에서 제목 확인 후 Zotero에 직접 추가하세요)` : ''}\n\nZotero에서: 파일 → 가져오기(Import) → 이 파일 선택\n이후 Word의 Zotero 탭에서 인용 삽입·참고문헌 자동 생성이 가능합니다.`);
+        } catch (e) { alert('RIS 내보내기 오류: ' + e.message); }
+      };
+
       return (
-        React.createElement("div", {className: "space-y-6"}, React.createElement("div", {className: "p-4 bg-blue-50 rounded-lg"}, React.createElement("p", {className: "text-sm text-gray-700"}, `선택한 변수(${allVars.join(', ')}) 관련 참고문헌 ${displayTotal}건입니다. `, React.createElement("span", {className: "text-xs text-gray-500"}, `(referenceDB ${Object.keys(referenceDB).length}건 기반, 매칭 ${matched.length}건 + 미매칭 ${unmatched.length}건)`)), React.createElement("div", {className: "flex gap-4 mt-2 text-xs"}, React.createElement("span", {className: "flex items-center gap-1"}, React.createElement("span", {className: "inline-block w-3 h-3 rounded", style: { backgroundColor: '#F57C00' }}), " 해외원전"), React.createElement("span", {className: "flex items-center gap-1"}, React.createElement("span", {className: "inline-block w-3 h-3 rounded", style: { backgroundColor: '#4CAF50' }}), " SVU 논문"), React.createElement("span", {className: "flex items-center gap-1"}, React.createElement("span", {className: "inline-block w-3 h-3 rounded", style: { backgroundColor: '#2E75B6' }}), " 학술지/타학교"))), foreignRefs.length > 0 && (
+        React.createElement("div", {className: "space-y-6"},
+          // ★ [2026-12-12] Zotero 내보내기 바
+          React.createElement("div", {className: "p-3 rounded-lg flex items-center gap-3 flex-wrap", style: { backgroundColor: '#FFF4F0', border: '1.5px solid #CC2936' }},
+            React.createElement("span", {style: { fontSize: '18px' }}, "📚"),
+            React.createElement("div", {style: { flex: 1, minWidth: '200px' }},
+              React.createElement("p", {className: "text-sm font-bold", style: { color: '#CC2936' }}, "Zotero로 내보내기"),
+              React.createElement("p", {className: "text-xs text-gray-500"}, "아래 참고문헌을 .ris 파일로 저장 → Zotero에서 가져오면 Word 인용 삽입·참고문헌 자동 생성에 쓸 수 있어요.")),
+            React.createElement("button", {onClick: exportRIS, className: "px-4 py-2 rounded-lg text-sm font-bold text-white", style: { backgroundColor: '#CC2936', border: 'none', cursor: 'pointer' }}, ".ris 다운로드")),
+          React.createElement("div", {className: "p-4 bg-blue-50 rounded-lg"}, React.createElement("p", {className: "text-sm text-gray-700"}, `선택한 변수(${allVars.join(', ')}) 관련 참고문헌 ${displayTotal}건입니다. `, React.createElement("span", {className: "text-xs text-gray-500"}, `(referenceDB ${Object.keys(referenceDB).length}건 기반, 매칭 ${matched.length}건 + 미매칭 ${unmatched.length}건)`)), React.createElement("div", {className: "flex gap-4 mt-2 text-xs"}, React.createElement("span", {className: "flex items-center gap-1"}, React.createElement("span", {className: "inline-block w-3 h-3 rounded", style: { backgroundColor: '#F57C00' }}), " 해외원전"), React.createElement("span", {className: "flex items-center gap-1"}, React.createElement("span", {className: "inline-block w-3 h-3 rounded", style: { backgroundColor: '#4CAF50' }}), " SVU 논문"), React.createElement("span", {className: "flex items-center gap-1"}, React.createElement("span", {className: "inline-block w-3 h-3 rounded", style: { backgroundColor: '#2E75B6' }}), " 학술지/타학교"))), foreignRefs.length > 0 && (
             React.createElement("div", {className: "p-6 bg-white rounded-lg border-2 border-gray-200"}, React.createElement("h3", {className: "font-bold text-lg mb-4", style: { color: '#1F3864' }}, `해외 논문 / 원전 (${foreignRefs.length}건)`), React.createElement("div", {className: "space-y-2"}, renderRefList(foreignRefs)))
           ), svuRefs.length > 0 && (
             React.createElement("div", {className: "p-6 bg-white rounded-lg border-2 border-gray-200"}, React.createElement("h3", {className: "font-bold text-lg mb-4", style: { color: '#1F3864' }}, `SVU 학위논문 (${svuRefs.length}건)`), React.createElement("div", {className: "space-y-2"}, renderRefList(svuRefs)))
@@ -38765,12 +39041,71 @@ const ResumeBanner = ({ onSelect }) => {
   );
 };
 
+// [2026-12-12] 내 작업 파일 저장/불러오기 — 서버 없이 기기 간 이동 (localStorage ↔ .json)
+const pcExportWork = () => {
+  try {
+    const raw = localStorage.getItem('paperCompass_progress_v1');
+    if (!raw) { alert('저장할 진행 내용이 아직 없습니다.\n"주제 찾기 · 연구모형 설계"에서 작업을 시작하면 자동 저장됩니다.'); return; }
+    const s = JSON.parse(raw);
+    const payload = { app: '논문나침반', kind: 'progress', ver: 1, exportedAt: new Date().toISOString(), ...s };
+    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json;charset=utf-8' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `논문나침반_내작업_${new Date().toISOString().slice(0, 10)}.json`;
+    a.click();
+  } catch (e) { alert('저장 파일 생성 오류: ' + e.message); }
+};
+const pcImportWork = (onDone) => {
+  const input = document.createElement('input');
+  input.type = 'file'; input.accept = '.json,application/json';
+  input.onchange = (ev) => {
+    const file = ev.target.files && ev.target.files[0]; if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      try {
+        const s = JSON.parse(reader.result);
+        const looksValid = s && typeof s === 'object' &&
+          (Number.isInteger(s.step) || Array.isArray(s.ivs) || Array.isArray(s.dvs));
+        if (!looksValid) { alert('논문나침반 작업 파일이 아닌 것 같습니다.\n"내 작업 파일로 저장"으로 만든 .json 파일을 선택해 주세요.'); return; }
+        // 알려진 필드만 선별 저장 (복원 로직이 한 번 더 타입 검증함)
+        const clean = {
+          step: Number.isInteger(s.step) ? s.step : 0,
+          ivs: Array.isArray(s.ivs) ? s.ivs.filter(x => typeof x === 'string') : [],
+          dvs: Array.isArray(s.dvs) ? s.dvs.filter(x => typeof x === 'string') : [],
+          meds: Array.isArray(s.meds) ? s.meds.filter(x => typeof x === 'string') : [],
+          mods: Array.isArray(s.mods) ? s.mods.filter(x => typeof x === 'string') : [],
+          topic: typeof s.topic === 'string' ? s.topic : '',
+          target: typeof s.target === 'string' ? s.target : '',
+          savedAt: Date.now()
+        };
+        localStorage.setItem('paperCompass_progress_v1', JSON.stringify(clean));
+        if (typeof onDone === 'function') onDone(clean);
+      } catch (e) { alert('파일을 읽을 수 없습니다: ' + e.message); }
+    };
+    reader.readAsText(file, 'utf-8');
+  };
+  input.click();
+};
+const WorkFileBar = ({ onSelect }) => {
+  return h('div', { style: { maxWidth: '1080px', margin: '0 auto 10px', padding: '0 20px' } },
+    h('div', { style: { display: 'flex', alignItems: 'center', gap: '10px', flexWrap: 'wrap', background: '#fff', border: '1.5px solid #E3EAF4', borderRadius: '12px', padding: '10px 16px' } },
+      h('span', { style: { fontSize: '16px' } }, '💾'),
+      h('div', { style: { flex: 1, minWidth: '240px' } },
+        h('p', { style: { fontSize: '12px', fontWeight: 'bold', color: '#1F3864' } }, '내 작업은 이 브라우저에 자동 저장됩니다'),
+        h('p', { style: { fontSize: '11px', color: '#90A4AE' } }, '다른 컴퓨터로 옮기려면 파일로 저장했다가 거기서 불러오세요. (서버 전송 없음 — 파일은 내 손에만)')),
+      h('button', { onClick: pcExportWork,
+        style: { padding: '7px 14px', borderRadius: '8px', fontSize: '12px', fontWeight: 'bold', color: '#1F3864', background: '#EEF3FB', border: '1px solid #C9D8EF', cursor: 'pointer' } }, '💾 내 작업 파일로 저장'),
+      h('button', { onClick: () => pcImportWork((s) => { alert(`✅ 불러왔습니다. (${['주제 탐색','독립변수 선택','종속변수 선택','매개변수 선택','조절변수 선택','논문 유형','연구모형 확인','설문지 구성','구글폼 만들기','최종 산출물'][Math.min(s.step, 9)] || '진행'} 단계부터 이어집니다)`); onSelect('thesis'); }),
+        style: { padding: '7px 14px', borderRadius: '8px', fontSize: '12px', fontWeight: 'bold', color: '#fff', background: '#1F3864', border: 'none', cursor: 'pointer' } }, '📂 작업 파일 불러오기')
+    ));
+};
+
 const HomeScreen = ({ onSelect }) => {
   const [showAdmin, setShowAdmin] = useState(false);
   const cards = [
     {id:'thesis',icon:'🧭',title:'주제 찾기 · 연구모형 설계',sub:'처음이라면 여기서 시작하세요',
       desc:'변수를 몰라도 괜찮습니다. 질문에 답하면 선배 논문을 바탕으로 변수를 추천하고, 연구모형 설계부터 설문지·구글폼까지 9단계로 안내합니다.',
-      features:[`선배 논문 ${dbStats.total||216}편 기반 변수 추천 (몰라도 OK)`,'선행연구 몇 편 있는지 자동 확인','설문지 자동 생성 + 구글폼 내보내기','선행연구표·참고문헌 자동 출력','하다가 꺼도 자동 저장 — 이어서 가능'],color:'#1F3864',bg:'#EEF3FB'},
+      features:[`선배 논문 ${dbStats.total||216}편 기반 변수 추천 (몰라도 OK)`,'선행연구 몇 편 있는지 자동 확인','설문지 자동 생성 + 구글폼 내보내기','선행연구표·참고문헌 자동 출력','하다가 꺼도 자동 저장 — 파일로 백업해 다른 PC에서도 이어가기'],color:'#1F3864',bg:'#EEF3FB'},
     {id:'stats',icon:'📊',title:'설문 데이터 분석',sub:'엑셀만 올리면 4·5장 초안까지',
       desc:'엑셀 업로드 → 전처리·신뢰도·EFA·상관·회귀·매개·조절·조절된매개까지 박사논문급 분석. 4·5장 본문 자동 작성 + 학위논문 1차 초안 통합 다운로드까지 한 번에.',
       features:['전처리 자동화 (역채점·결측·직선응답)','EFA·신뢰도·상관·회귀 (SPSS급)','Hayes Model 4·7 부트스트랩 (PROCESS Macro급)','📝 4·5장 본문 자동 작성 (학위논문 양식)','🎓 1차 초안 통합 다운로드 (1~5장 .docx)'],color:'#1a6b3a',bg:'#EDF7EF'},
@@ -38805,6 +39140,7 @@ const HomeScreen = ({ onSelect }) => {
       h('p',{style:{fontSize:'13px',color:'#aaa',marginTop:'4px'}},'어떤 작업을 도와드릴까요?')
     ),
     h(ResumeBanner,{onSelect}),
+    h(WorkFileBar,{onSelect}),
     h('div',{style:{maxWidth:'1080px',margin:'0 auto',padding:'0 20px 60px',display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(300px,1fr))',gap:'24px'}},
       ...cards.map(card=>h('div',{
         key:card.id,onClick:()=>{if(card.disabled){alert('🚧 공사중입니다!\n\n기능 업그레이드 진행 중이니 조금만 기다려주세요.');return;}onSelect(card.id);},
